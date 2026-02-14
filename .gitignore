@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+tfplan
+
+# Azure
+.azure/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Sensibles
+*.pem
+*.key
+kubeconfig
